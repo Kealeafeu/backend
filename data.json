@@ -1,0 +1,84 @@
+{
+  "termes": [
+    {
+      "id": 1,
+      "nom": "MPLS",
+      "definition": "Multiprotocol Label Switching, une technologie de commutation de paquets.",
+      "categorie": "Réseaux IP",
+      "exemple": "Utilisé pour VPN et la QOS",
+      "favori": false
+    },
+    {
+      "id": 2,
+      "nom": "LTE",
+      "definition": "Long Term Evolution, standard de communication mobile 4G.",
+      "categorie": "Réseaux mobiles",
+      "exemple": "Utilisé pour la 4G",
+      "favori": true
+    },
+    {
+      "id": 3,
+      "nom": "Sécurité",
+      "definition": "Protection des systèmes contre les menaces",
+      "categorie": "Sécurité",
+      "exemple": "Authentification multi-facteurs",
+      "favori": true
+    },
+    {
+      "id": 4,
+      "nom": "Réseaux",
+      "definition": "Interconnexion de systèmes pour échanger des données",
+      "categorie": "Réseaux",
+      "exemple": "LAN, WAN, VLAN",
+      "favori": false
+    },
+    {
+      "id": 5,
+      "nom": "IPsec",
+      "definition": "Protocole de sécurité pour les communications IP",
+      "categorie": "Réseaux",
+      "exemple": "VPN sécurisé",
+      "favori": false
+    },
+    {
+      "id": 6,
+      "nom": "DNS",
+      "definition": "Système de noms de domaine permettant de traduire les adresses IP",
+      "categorie": "Internet",
+      "exemple": "www.exemple.com → 192.168.1.1",
+      "favori": false
+    },
+    {
+      "id": 7,
+      "nom": "HTTP",
+      "definition": "Protocole de transfert hypertexte utilisé pour le web",
+      "categorie": "Internet",
+      "exemple": "Navigation web",
+      "favori": false
+    },
+    {
+      "id": 8,
+      "nom": "HTTPS",
+      "definition": "Version sécurisée de HTTP avec chiffrement TLS",
+      "categorie": "Internet",
+      "exemple": "Sites bancaires",
+      "favori": false
+    },
+    {
+      "id": 9,
+      "nom": "IP",
+      "definition": "Internet Protocol",
+      "categorie": "IP",
+      "exemple": "IPV6",
+      "favori": false
+    },
+    {
+      "id": 10,
+      "nom": "WEB",
+      "definition": "WKJJEKD",
+      "categorie": "Https",
+      "exemple": "Page",
+      "favori": false
+    }
+  ]
+}
